@@ -1,0 +1,56 @@
+
+ENTERPRISE NETWORK TROUBLESHOOTING GUIDE
+
+Purpose:
+This guide helps employees troubleshoot internet connectivity and internal network access problems.
+
+Issue:
+Employee cannot connect to Wi-Fi, Ethernet, or internal company resources.
+
+Possible Causes:
+1. Wi-Fi is disabled.
+2. Ethernet cable is disconnected.
+3. Invalid IP configuration.
+4. DNS resolution failure.
+5. Firewall restrictions.
+6. Network adapter issues.
+7. Internal network outage.
+8. Corporate VPN is disconnected.
+
+Troubleshooting Steps:
+
+1. Check whether the device has an active internet connection.
+2. Verify Wi-Fi or Ethernet connectivity.
+3. Restart the network adapter if permitted.
+4. Check the IP configuration.
+5. Verify DNS resolution.
+6. Restart the computer.
+7. Connect to the corporate VPN if remote access is required.
+8. Check whether other employees are experiencing the same issue.
+
+Useful Windows Commands:
+
+ipconfig /all
+
+ipconfig /displaydns
+
+nslookup example.com
+
+ping example.com
+
+Expected Result:
+The device should connect to the authorized network and access required company resources.
+
+Escalation:
+Contact the IT network team if the issue continues.
+
+Provide:
+- Device name
+- Network type
+- Location
+- IP configuration details where appropriate
+- Error messages
+- Affected applications
+
+Security Notes:
+Do not bypass firewall restrictions or change corporate network settings without authorization.

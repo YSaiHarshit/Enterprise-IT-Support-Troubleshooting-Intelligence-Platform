@@ -1,0 +1,155 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+How do I troubleshoot VPN connection issues?,"['ENTERPRISE NETWORK TROUBLESHOOTING GUIDE\n\nPurpose:\nThis guide helps employees troubleshoot internet connectivity and internal network access problems.\n\nIssue:\nEmployee cannot connect to Wi-Fi, Ethernet, or internal company resources.\n\nPossible Causes:\n1. Wi-Fi is disabled.\n2. Ethernet cable is disconnected.\n3. Invalid IP configuration.\n4. DNS resolution failure.\n5. Firewall restrictions.\n6. Network adapter issues.\n7. Internal network outage.\n8. Corporate VPN is disconnected.\n\nTroubleshooting Steps:', 'ENTERPRISE VPN TROUBLESHOOTING\n\nIssue:\nEmployee cannot connect to the company VPN.\n\nPossible Causes:\n1. Incorrect username or password.\n2. MFA authentication failure.\n3. Internet connectivity issues.\n4. Outdated VPN client.\n5. VPN server unavailable.\n\nTroubleshooting Steps:\n\n1. Check internet connectivity.\n2. Verify corporate login credentials.\n3. Complete MFA authentication.\n4. Restart the VPN client.\n5. Check for available VPN client updates.\n6. Restart the computer.\n7. Try connecting again.\n\nIf the problem continues, contact the IT support team.', 'CORPORATE PASSWORD RESET GUIDE\n\nPurpose:\nThis guide explains how employees can reset forgotten or expired corporate passwords.\n\nIssue:\nEmployee cannot log in because the corporate password is forgotten or expired.\n\nPossible Causes:\n1. Incorrect password.\n2. Password expiration.\n3. Account lockout.\n4. Multiple unsuccessful login attempts.\n5. MFA verification failure.\n6. Account disabled by administrator.\n\nPassword Reset Procedure:', 'Troubleshooting Steps:\n\n1. Check whether the device has an active internet connection.\n2. Verify Wi-Fi or Ethernet connectivity.\n3. Restart the network adapter if permitted.\n4. Check the IP configuration.\n5. Verify DNS resolution.\n6. Restart the computer.\n7. Connect to the corporate VPN if remote access is required.\n8. Check whether other employees are experiencing the same issue.\n\nUseful Windows Commands:\n\nipconfig /all\n\nipconfig /displaydns\n\nnslookup example.com\n\nping example.com\n\nExpected Result:\nThe device should connect to the authorized network and access required company resources.\n\nEscalation:\nContact the IT network team if the issue continues.', 'Security Notes:\nDo not forward company emails to personal accounts. Never share corporate passwords or MFA codes.']","### Issue Understanding
+The employee is experiencing issues connecting to the company VPN.
+
+### Possible Cause
+1. Incorrect username or password.
+2. MFA authentication failure.
+3. Internet connectivity issues.
+4. Outdated VPN client.
+5. VPN server unavailable.
+
+### Troubleshooting Steps
+1. Check internet connectivity.
+2. Verify corporate login credentials.
+3. Complete MFA authentication.
+4. Restart the VPN client.
+5. Check for available VPN client updates.
+6. Restart the computer.
+7. Try connecting again.
+
+### Expected Result
+The VPN connection should be established successfully, allowing access to company resources.
+
+### When to Contact IT Support
+If the problem continues after following the troubleshooting steps, contact the IT support team for further assistance.","Check your VPN connection, verify internet connectivity, confirm your VPN credentials and restart the VPN client. Contact IT Support if the issue continues.",0.875,,0.9166666666361111,1.0
+How do I reset my corporate password?,"['CORPORATE PASSWORD RESET GUIDE\n\nPurpose:\nThis guide explains how employees can reset forgotten or expired corporate passwords.\n\nIssue:\nEmployee cannot log in because the corporate password is forgotten or expired.\n\nPossible Causes:\n1. Incorrect password.\n2. Password expiration.\n3. Account lockout.\n4. Multiple unsuccessful login attempts.\n5. MFA verification failure.\n6. Account disabled by administrator.\n\nPassword Reset Procedure:', ""Password Reset Procedure:\n\n1. Open the organization's official password-reset portal.\n2. Enter the corporate username.\n3. Complete identity verification.\n4. Complete MFA verification if required.\n5. Create a new password according to company policy.\n6. Submit the password reset request.\n7. Wait for confirmation.\n8. Sign in using the new password.\n\nIf Password Reset Fails:\n\n1. Check the displayed error message.\n2. Verify the registered identity verification method.\n3. Check whether the account is locked.\n4. Contact the IT service desk if the reset portal is unavailable.\n\nExpected Result:\nThe employee should be able to log in successfully using the new password."", 'Security Notes:\nDo not forward company emails to personal accounts. Never share corporate passwords or MFA codes.', 'Expected Result:\nThe employee should be able to log in successfully using the new password.\n\nEscalation:\nContact IT support if the account remains locked or password reset fails.\n\nProvide:\n- Corporate username\n- Error message\n- Time of failure\n- Device information\n\nSecurity Notes:\nNever share passwords, MFA codes, or recovery codes. Never send passwords through email or chat.', 'Escalation:\nContact the IT network team if the issue continues.\n\nProvide:\n- Device name\n- Network type\n- Location\n- IP configuration details where appropriate\n- Error messages\n- Affected applications\n\nSecurity Notes:\nDo not bypass firewall restrictions or change corporate network settings without authorization.']","### Issue Understanding
+You need to reset your corporate password because you are unable to log in.
+
+### Possible Cause
+The issue may be due to:
+1. Forgotten password.
+2. Password expiration.
+3. Account lockout.
+4. Multiple unsuccessful login attempts.
+5. MFA verification failure.
+6. Account disabled by administrator.
+
+### Troubleshooting Steps
+1. Open the organization's official password-reset portal.
+2. Enter your corporate username.
+3. Complete the identity verification process.
+4. If required, complete the MFA verification.
+5. Create a new password that complies with company policy.
+6. Submit the password reset request.
+7. Wait for confirmation.
+8. Sign in using your new password.
+
+### Expected Result
+You should be able to log in successfully using the new password.
+
+### When to Contact IT Support
+If the password reset fails or if your account remains locked, contact IT Support. When reaching out, please provide:
+- Your corporate username
+- Any error message displayed
+- The time of failure
+- Device information",Follow the corporate password reset procedure and verify your identity. Contact IT Support if you cannot reset your password.,1.0,,0.9166666666361111,1.0
+Outlook is not receiving emails. What should I check?,"['MICROSOFT OUTLOOK TROUBLESHOOTING GUIDE\n\nPurpose:\nThis guide helps employees resolve common Microsoft Outlook email problems.\n\nIssue:\nOutlook is not sending or receiving emails, or email synchronization is failing.\n\nPossible Causes:\n1. Internet connectivity problem.\n2. Outlook is in Work Offline mode.\n3. Incorrect account authentication.\n4. Mailbox storage limit reached.\n5. Outdated Outlook application.\n6. Outlook profile issue.\n7. Microsoft mail service outage.\n8. MFA authentication failure.\n\nTroubleshooting Steps:', ""Troubleshooting Steps:\n\n1. Verify internet connectivity.\n2. Check whether Outlook is in Work Offline mode.\n3. Restart Outlook.\n4. Sign out and sign in using the corporate account.\n5. Complete MFA authentication if requested.\n6. Check mailbox storage availability.\n7. Check whether the issue occurs in approved webmail.\n8. Update Outlook through the approved software process.\n9. Record any error messages.\n\nExpected Result:\nOutlook should successfully connect to the organization's email service and synchronize messages.\n\nEscalation:\nContact the IT support team if the issue continues.\n\nProvide:\n- Outlook version\n- Operating system\n- Error message\n- Time of failure\n- Whether webmail is working"", 'Expected Result:\nThe approved application should install successfully and launch without errors.\n\nEscalation:\nSubmit a software installation request to the IT service desk.\n\nProvide:\n- Software name\n- Software version\n- Device name\n- Operating system\n- Installation error message\n- Business requirement\n\nSecurity Notes:\nDo not install unauthorized or pirated software. Do not bypass administrator permissions or disable antivirus protection.', 'Troubleshooting Steps:\n\n1. Check whether the device has an active internet connection.\n2. Verify Wi-Fi or Ethernet connectivity.\n3. Restart the network adapter if permitted.\n4. Check the IP configuration.\n5. Verify DNS resolution.\n6. Restart the computer.\n7. Connect to the corporate VPN if remote access is required.\n8. Check whether other employees are experiencing the same issue.\n\nUseful Windows Commands:\n\nipconfig /all\n\nipconfig /displaydns\n\nnslookup example.com\n\nping example.com\n\nExpected Result:\nThe device should connect to the authorized network and access required company resources.\n\nEscalation:\nContact the IT network team if the issue continues.', 'ENTERPRISE SOFTWARE INSTALLATION GUIDE\n\nPurpose:\nThis guide explains the approved procedure for installing software on company-managed devices.\n\nIssue:\nEmployee cannot install required software or installation fails.\n\nPossible Causes:\n1. Insufficient administrator permissions.\n2. Software is not approved.\n3. Insufficient disk space.\n4. Unsupported operating system.\n5. Network connectivity issue.\n6. Outdated installation package.\n7. Software licensing restrictions.\n8. Antivirus or endpoint protection restrictions.\n\nInstallation Procedure:']","### Issue Understanding
+The employee is experiencing an issue where Outlook is not receiving emails.
+
+### Possible Cause
+Several factors could contribute to this issue, including:
+1. Internet connectivity problem.
+2. Outlook is in Work Offline mode.
+3. Incorrect account authentication.
+4. Mailbox storage limit reached.
+5. Outdated Outlook application.
+6. Outlook profile issue.
+7. Microsoft mail service outage.
+8. MFA authentication failure.
+
+### Troubleshooting Steps
+1. Verify internet connectivity to ensure you are connected to the internet.
+2. Check whether Outlook is in Work Offline mode and disable it if it is.
+3. Restart Outlook to refresh the application.
+4. Sign out of Outlook and sign back in using your corporate account.
+5. Complete any Multi-Factor Authentication (MFA) if prompted.
+6. Check your mailbox storage availability to ensure you have not reached the limit.
+7. Test if the issue occurs when accessing approved webmail.
+8. Update Outlook through the approved software process to ensure you have the latest version.
+9. Record any error messages that appear during these steps.
+
+### Expected Result
+After following these steps, Outlook should successfully connect to the organization's email service and synchronize messages.
+
+### When to Contact IT Support
+If the issue persists after completing the troubleshooting steps, please contact IT Support. When doing so, provide the following information:
+- Outlook version
+- Operating system
+- Error message
+- Time of failure
+- Whether webmail is working","Check internet connectivity, Outlook connectivity, mailbox storage and synchronization. Restart Outlook and contact IT Support if the issue continues.",,,0.9166666666361111,1.0
+My computer cannot connect to the network. How can I troubleshoot it?,"['ENTERPRISE NETWORK TROUBLESHOOTING GUIDE\n\nPurpose:\nThis guide helps employees troubleshoot internet connectivity and internal network access problems.\n\nIssue:\nEmployee cannot connect to Wi-Fi, Ethernet, or internal company resources.\n\nPossible Causes:\n1. Wi-Fi is disabled.\n2. Ethernet cable is disconnected.\n3. Invalid IP configuration.\n4. DNS resolution failure.\n5. Firewall restrictions.\n6. Network adapter issues.\n7. Internal network outage.\n8. Corporate VPN is disconnected.\n\nTroubleshooting Steps:', 'Troubleshooting Steps:\n\n1. Check whether the device has an active internet connection.\n2. Verify Wi-Fi or Ethernet connectivity.\n3. Restart the network adapter if permitted.\n4. Check the IP configuration.\n5. Verify DNS resolution.\n6. Restart the computer.\n7. Connect to the corporate VPN if remote access is required.\n8. Check whether other employees are experiencing the same issue.\n\nUseful Windows Commands:\n\nipconfig /all\n\nipconfig /displaydns\n\nnslookup example.com\n\nping example.com\n\nExpected Result:\nThe device should connect to the authorized network and access required company resources.\n\nEscalation:\nContact the IT network team if the issue continues.', 'ENTERPRISE VPN TROUBLESHOOTING\n\nIssue:\nEmployee cannot connect to the company VPN.\n\nPossible Causes:\n1. Incorrect username or password.\n2. MFA authentication failure.\n3. Internet connectivity issues.\n4. Outdated VPN client.\n5. VPN server unavailable.\n\nTroubleshooting Steps:\n\n1. Check internet connectivity.\n2. Verify corporate login credentials.\n3. Complete MFA authentication.\n4. Restart the VPN client.\n5. Check for available VPN client updates.\n6. Restart the computer.\n7. Try connecting again.\n\nIf the problem continues, contact the IT support team.', ""Troubleshooting Steps:\n\n1. Verify internet connectivity.\n2. Check whether Outlook is in Work Offline mode.\n3. Restart Outlook.\n4. Sign out and sign in using the corporate account.\n5. Complete MFA authentication if requested.\n6. Check mailbox storage availability.\n7. Check whether the issue occurs in approved webmail.\n8. Update Outlook through the approved software process.\n9. Record any error messages.\n\nExpected Result:\nOutlook should successfully connect to the organization's email service and synchronize messages.\n\nEscalation:\nContact the IT support team if the issue continues.\n\nProvide:\n- Outlook version\n- Operating system\n- Error message\n- Time of failure\n- Whether webmail is working"", 'CORPORATE PASSWORD RESET GUIDE\n\nPurpose:\nThis guide explains how employees can reset forgotten or expired corporate passwords.\n\nIssue:\nEmployee cannot log in because the corporate password is forgotten or expired.\n\nPossible Causes:\n1. Incorrect password.\n2. Password expiration.\n3. Account lockout.\n4. Multiple unsuccessful login attempts.\n5. MFA verification failure.\n6. Account disabled by administrator.\n\nPassword Reset Procedure:']","### Issue Understanding
+The employee is experiencing issues connecting their computer to the network.
+
+### Possible Cause
+Several factors could be causing the connectivity issue, including:
+1. Wi-Fi is disabled.
+2. Ethernet cable is disconnected.
+3. Invalid IP configuration.
+4. DNS resolution failure.
+5. Firewall restrictions.
+6. Network adapter issues.
+7. Internal network outage.
+8. Corporate VPN is disconnected.
+
+### Troubleshooting Steps
+1. Check whether the device has an active internet connection.
+2. Verify Wi-Fi or Ethernet connectivity.
+3. Restart the network adapter if permitted.
+4. Check the IP configuration using the command `ipconfig /all`.
+5. Verify DNS resolution using the command `nslookup example.com`.
+6. Restart the computer.
+7. Connect to the corporate VPN if remote access is required.
+8. Check whether other employees are experiencing the same issue.
+
+### Expected Result
+The device should connect to the authorized network and access required company resources.
+
+### When to Contact IT Support
+If the issue continues after following the troubleshooting steps, please contact the IT support team for further assistance.","Check network cables or Wi-Fi connectivity, restart the network adapter and verify network connectivity. Contact IT Support if the problem continues.",,,0.99999999995,1.0
+How can I install approved company software?,"['Expected Result:\nThe approved application should install successfully and launch without errors.\n\nEscalation:\nSubmit a software installation request to the IT service desk.\n\nProvide:\n- Software name\n- Software version\n- Device name\n- Operating system\n- Installation error message\n- Business requirement\n\nSecurity Notes:\nDo not install unauthorized or pirated software. Do not bypass administrator permissions or disable antivirus protection.', ""Installation Procedure:\n\n1. Verify that the software is approved by the organization.\n2. Open the company's software portal.\n3. Search for the required application.\n4. Verify software compatibility.\n5. Select the approved installation option.\n6. Follow the installation instructions.\n7. Restart the device if required.\n8. Open the application and verify successful installation.\n\nIf Installation Fails:\n\n1. Check internet connectivity.\n2. Verify available disk space.\n3. Check operating system compatibility.\n4. Record the installation error.\n5. Restart the device if appropriate.\n6. Retry installation through the approved software portal.\n7. Contact IT support if the problem continues."", 'ENTERPRISE SOFTWARE INSTALLATION GUIDE\n\nPurpose:\nThis guide explains the approved procedure for installing software on company-managed devices.\n\nIssue:\nEmployee cannot install required software or installation fails.\n\nPossible Causes:\n1. Insufficient administrator permissions.\n2. Software is not approved.\n3. Insufficient disk space.\n4. Unsupported operating system.\n5. Network connectivity issue.\n6. Outdated installation package.\n7. Software licensing restrictions.\n8. Antivirus or endpoint protection restrictions.\n\nInstallation Procedure:', 'CORPORATE PASSWORD RESET GUIDE\n\nPurpose:\nThis guide explains how employees can reset forgotten or expired corporate passwords.\n\nIssue:\nEmployee cannot log in because the corporate password is forgotten or expired.\n\nPossible Causes:\n1. Incorrect password.\n2. Password expiration.\n3. Account lockout.\n4. Multiple unsuccessful login attempts.\n5. MFA verification failure.\n6. Account disabled by administrator.\n\nPassword Reset Procedure:', 'Security Notes:\nDo not forward company emails to personal accounts. Never share corporate passwords or MFA codes.']","### Issue Understanding
+You want to know how to install approved company software.
+
+### Possible Cause
+The installation may fail due to various reasons such as insufficient permissions, software not being approved, insufficient disk space, or network connectivity issues.
+
+### Troubleshooting Steps
+1. Verify that the software is approved by the organization.
+2. Open the company's software portal.
+3. Search for the required application.
+4. Verify software compatibility with your device.
+5. Select the approved installation option.
+6. Follow the installation instructions provided.
+7. Restart your device if required.
+8. Open the application to verify successful installation.
+
+If the installation fails, follow these additional steps:
+1. Check your internet connectivity.
+2. Verify that you have enough available disk space.
+3. Ensure your operating system is compatible with the software.
+4. Record any installation error messages.
+5. Restart your device if appropriate.
+6. Retry the installation through the approved software portal.
+
+### Expected Result
+The approved application should install successfully and launch without errors.
+
+### When to Contact IT Support
+If you continue to experience issues after following the troubleshooting steps, please contact IT Support. When submitting a request, provide the following information:
+- Software name
+- Software version
+- Device name
+- Operating system
+- Installation error message
+- Business requirement",Use the approved software installation procedure or company software portal. Contact IT Support if installation requires permissions or fails.,,,0.9999999999666667,1.0

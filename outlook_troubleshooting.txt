@@ -1,0 +1,46 @@
+
+MICROSOFT OUTLOOK TROUBLESHOOTING GUIDE
+
+Purpose:
+This guide helps employees resolve common Microsoft Outlook email problems.
+
+Issue:
+Outlook is not sending or receiving emails, or email synchronization is failing.
+
+Possible Causes:
+1. Internet connectivity problem.
+2. Outlook is in Work Offline mode.
+3. Incorrect account authentication.
+4. Mailbox storage limit reached.
+5. Outdated Outlook application.
+6. Outlook profile issue.
+7. Microsoft mail service outage.
+8. MFA authentication failure.
+
+Troubleshooting Steps:
+
+1. Verify internet connectivity.
+2. Check whether Outlook is in Work Offline mode.
+3. Restart Outlook.
+4. Sign out and sign in using the corporate account.
+5. Complete MFA authentication if requested.
+6. Check mailbox storage availability.
+7. Check whether the issue occurs in approved webmail.
+8. Update Outlook through the approved software process.
+9. Record any error messages.
+
+Expected Result:
+Outlook should successfully connect to the organization's email service and synchronize messages.
+
+Escalation:
+Contact the IT support team if the issue continues.
+
+Provide:
+- Outlook version
+- Operating system
+- Error message
+- Time of failure
+- Whether webmail is working
+
+Security Notes:
+Do not forward company emails to personal accounts. Never share corporate passwords or MFA codes.

@@ -1,0 +1,24 @@
+
+ENTERPRISE VPN TROUBLESHOOTING
+
+Issue:
+Employee cannot connect to the company VPN.
+
+Possible Causes:
+1. Incorrect username or password.
+2. MFA authentication failure.
+3. Internet connectivity issues.
+4. Outdated VPN client.
+5. VPN server unavailable.
+
+Troubleshooting Steps:
+
+1. Check internet connectivity.
+2. Verify corporate login credentials.
+3. Complete MFA authentication.
+4. Restart the VPN client.
+5. Check for available VPN client updates.
+6. Restart the computer.
+7. Try connecting again.
+
+If the problem continues, contact the IT support team.
